@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music — Rafan</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">RAFAN.</a>
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="music.html" class="active">MUSIC</a>
+            <a href="connect.html">CONNECT</a>
+        </nav>
+        <span class="issue">VOL. 001 — 2026</span>
+    </header>
+
+    <main class="music-page">
+
+        <section class="music-heading">
+            <span class="section-label">04 / SOUNDTRACK OF MY LIFE</span>
+            <h1>MY KIND OF<br><span>MUSIC.</span></h1>
+            <p>Some songs stay longer than others.</p>
+        </section>
+
+        <section class="artists-section">
+            <div class="music-section-heading">
+                <span class="section-label">01 / ON REPEAT</span>
+                <h2>FAVORITE ARTISTS.</h2>
+            </div>
+
+
+            <div class="artist-grid">
+
+                <div class="artist-card">
+                    <img src="images/lany.jpg" alt="LANY">
+                    <h3>LANY</h3>
+                    <p>Dreamy Pop / Indie</p>
+                </div>
+
+                <div class="artist-card">
+                    <img src="images/justin.jpg" alt="Justin Bieber">
+                    <h3>Justin Bieber</h3>
+                    <p>Pop / R&B</p>
+                </div>
+
+                <div class="artist-card">
+                    <img src="images/taylor.jpg" alt="Taylor Swift">
+                    <h3>Taylor Swift</h3>
+                    <p>Pop / Storytelling</p>
+                </div>
+
+                <div class="artist-card">
+                    <img src="images/daniel.jpg" alt="Daniel Caesar">
+                    <h3>Daniel Caesar</h3>
+                    <p>Soul / R&B</p>
+                </div>
+
+                <div class="artist-card">
+                    <img src="images/sza.jpg" alt="SZA">
+                    <h3>SZA</h3>
+                    <p>Alternative R&B</p>
+                </div>
+
+            </div>
+
+
+
+
+
+            </div>
+
+
+
+            </div>
+        </section>
+
+        <section class="songs-section">
+
+            <div class="music-section-heading">
+                <span class="section-label">02 / PERSONAL PLAYLIST</span>
+                <h2>SONGS I LOVE.</h2>
+                <p>Pick a song. Let it play.</p>
+            </div>
+
+            <div class="song-list">
+
+                <button class="song song-select" data-track="04S1pkp1VaIqjg8zZqknR5" data-title="Enchanted"
+                    data-artist="Taylor Swift">
+                    <span>01</span>
+                    <div>
+                        <h3>Enchanted</h3>
+                        <p>Taylor Swift</p>
+                    </div>
+                    <span>SELECT ↗</span>
+                </button>
+
+                <button class="song song-select" data-track="1fDFHXcykq4iw8Gg7s5hG9" data-title="About You"
+                    data-artist="The 1975">
+                    <span>02</span>
+                    <div>
+                        <h3>About You</h3>
+                        <p>The 1975</p>
+                    </div>
+                    <span>SELECT ↗</span>
+                </button>
+
+                <button class="song song-select" data-track="5rDXfGMWI6S8wkXR0MHsvv" data-title="LOVE."
+                    data-artist="wave to earth">
+                    <span>03</span>
+                    <div>
+                        <h3>LOVE.</h3>
+                        <p>wave to earth</p>
+                    </div>
+                    <span>SELECT ↗</span>
+                </button>
+
+                <button class="song song-select" data-track="7H7ZHbscGyGV5VUCY7hG1u" data-title="you!"
+                    data-artist="LANY">
+                    <span>04</span>
+                    <div>
+                        <h3>you!</h3>
+                        <p>LANY</p>
+                    </div>
+                    <span>SELECT ↗</span>
+                </button>
+
+                <button class="song song-select" data-track="1bjeWoagtHmUKputLVyDxQ" data-title="Saturn"
+                    data-artist="SZA">
+                    <span>05</span>
+                    <div>
+                        <h3>Saturn</h3>
+                        <p>SZA</p>
+                    </div>
+                    <span>SELECT ↗</span>
+                </button>
+
+                <button class="song song-select" data-track="7IVukH71OXfAu3KudrrizN" data-title="Japanese Denim"
+                    data-artist="Daniel Caesar">
+                    <span>06</span>
+                    <div>
+                        <h3>Japanese Denim</h3>
+                        <p>Daniel Caesar</p>
+                    </div>
+                    <span>SELECT ↗</span>
+                </button>
+
+            </div>
+        </section>
+
+        <section class="player-section">
+
+            <div>
+                <span class="section-label">NOW PLAYING</span>
+                <h3 id="currentSong">Select a song</h3>
+                <p id="currentArtist">Your soundtrack starts here.</p>
+            </div>
+
+            <iframe id="spotifyPlayer" title="Spotify music player" width="100%" height="152" frameborder="0"
+                allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
+            </iframe>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
+<a href="index.html" class="active">MUSIC</a>
